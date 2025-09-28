@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE-Edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Alexsander Reis</title>
+    <!-- link para social medial icones-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+    <nav class="navbar">
+        <a href="#home" class="logo">Alexsander Reis</a>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#habilidades">Habilidades</a></li>
+            <li><a href="#projetos">Projetos</a></li>
+            <li><a href="#contatos">Contatos</a></li>
+        </ul>
+             <button id="theme-toggle">
+            <img src="luz.png" alt="Alternar modo claro/escuro">
+        </button>
+
+    <button class="hamburger-menu">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-conteudo">
+            <h1>Dev Front-end</h1>
+            <p><strong>Construindo aplicações web que misturem tecnologia com praticidade</strong></p>
+            <p class="highlight"><strong> especializando em desenvolvimento web, inteligencia artificial e cibersegurança</strong></p>
+            <a href="#contatos" class="cta-botao">Se conecte</a>
+        </div>
+        <div class="hero-imagem">
+            <img src="leko.jpg" alt="Imagem do Dev Alexsander" class="profile-img">
+        </div>
+    </section>
+
+    <section>
+
+    </section>
+
+    <!--Seção das habilidades-->
+    <section id="habilidades" class="habilidades">
+        <h2>Tecnologias conhecidas</h2>
+        <div class="grid-habilidades">
+            <div class="card-habilidades">
+                <i class="fa-brands fa-react"></i>
+                <h3>Tecnologias frontend</h3>
+                <p>React, HTML5, CSS3, JavaScript</p>
+            </div>
+
+             <div class="card-habilidades">
+                <i class="fa-brands fa-python"></i>
+                <h3>Tecnologias Python</h3>
+                <p>Python, SQL</p>
+            </div>
+        </div>
+    </section>
+<section id="projetos" class="projetos">
+    <h3>Projetos Feitos</h3>
+    <div class="grid-projetos">
+
+        <div class="card-projeto">
+            <a href="#"> <img src="hotel.jpg" alt="Projeto de Frontend">
+                <h4>Projeto Frontend</h4>
+                <p>Site de um Hotel</p>
+            </a>
+        </div>
+
+        <div class="card-projeto">
+            <a href="#"> <img src="js.jpg" alt="Projeto de JavaScript">
+                <h4>Projeto JavaScript</h4>
+                <p>Um jogo de adivinhar um número secreto aleatório</p>
+            </a>
+        </div>
+
+        <div class="card-projeto">
+           <!-- <a href="#"> <img src="#" alt="Projeto de Python">-->
+                <h4>Projetos Python</h4>
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<section id="contatos" class="contatos">
+    <h3>Entre em Contato</h3>
+    
+    <form id="formulario" class="formulario-contato" onsubmit="enviarWhats(event)">
+        
+        <div class="grupo-form">
+            <input type="text" placeholder="Seu nome" id="nome" class="campo-form" required>
+        </div>
+
+        <div class="grupo-form">
+            <textarea id="mensagem" class="campo-form" placeholder="Digite sua mensagem" required></textarea>
+        </div>
+
+        <button type="submit" class="btn-enviar">Enviar via Whatsapp</button>
+
+    </form>
+</section>
+</body>
+    <footer>
+        <p>© 2025 PortDev. All rights deserved to Alexsander Reis</p>
+        <div class="redes-sociais">
+            <a href="https://github.com/AlexsanderSRJ" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://www.instagram.com/lekosrj/" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/+5521998832155" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://www.linkedin.com/in/alexsander-reis-672753360/" target="_blank"><i class="fab fa-linkedin"></i></a>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
